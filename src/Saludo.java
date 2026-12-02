@@ -14,9 +14,10 @@ public class Saludo {
                 System.out.println("HOLA OICV");
             }
         }else if (k == 1) {
-            String[] nom = br.readLine().split(" ");
-            int nom_1 = Integer.parseInt(nom
-            for (int i = 0 ){
+            String nom = br.readLine();
+            int nom_1 = Integer.parseInt(nom);
+            for (int i = 0; i < n; i++ ){
+                System.out.println("Hola");
 
             }
 
